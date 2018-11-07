@@ -27,4 +27,9 @@ echo "1" > /proc/sys/net/ipv4/ip_forward
     iptables -t nat -A POSTROUTING -s "remoteip设置的网段" -j SNAT -to-source "localip设置的IP"
 例  iptables -t nat -A POSTROUTING -s "192.168.3.0/24" -j SNAT -to-source "202.1.2.5"
 ```
+##### 5.重启服务,并设置自动开启
+```
+   systemctl restart pptpd.service 
+   syetemctl enable  pptpd.service
+```
 ***
