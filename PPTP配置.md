@@ -7,16 +7,24 @@
 rpm -ivh _下载下来的安装包_
 ```
 ##### 2.1. 修改/etc/pptpd.conf
-```在文件最下边加：
+```
+  在文件最下边加：
   localip 本机IP地址 (202.1.2.5)
   remoteip 虚拟VPN的地址段 （192.168.3.1-50）
 ```
 ##### 2.2 修改/etc/ppp/chap-secrets
-```   client         server                   secret          IP addresses
+```   
+      client         server                   secret          IP addresses
       帐号           pptpd.conf中定义的名称     账户密码         允许连接的公网地址
 例如： harry         *（表示所有）              123             *（表示所有）
 ```
-##### 3.配置路由转发
-``` echo "1" > /proc/sys/net/ipv4/ip_forward 
+##### 3.配置内核，开启路由转发
+``` 
+echo "1" > /proc/sys/net/ipv4/ip_forward 
+```
+##### 4.设置iptables转发
+```
+    iptables -t nat -A POSTROUTING -s "remoteip设置的网段" -j SNAT -to-source "localip设置的IP"
+例  iptables -t nat -A POSTROUTING -s "192.168.3.0/24" -j SNAT -to-source "202.1.2.5"
 ```
 ***
