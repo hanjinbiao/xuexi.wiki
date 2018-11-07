@@ -1,0 +1,1 @@
+[GRE配置](https://github.com/hanjinbiao/xuexi/wiki/GRE配置)
