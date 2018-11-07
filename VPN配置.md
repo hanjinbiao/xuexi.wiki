@@ -15,3 +15,4 @@
 ```
 * ip addr add _本机设置的虚拟ip_  peer _对方设置的虚拟ip_ dev _tun0_
 * ip addr show
+****
