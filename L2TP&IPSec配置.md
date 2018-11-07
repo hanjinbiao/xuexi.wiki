@@ -31,6 +31,7 @@ conn IDC-PSK-noNAT
     rightprotoport=17/%any
 ```
 ###### 2.2 增加ipsec.secrets
+`vim /etc/ipsec.d/myipsec.secrets`
 ```   
       IP            任意用户名     预共享密钥   密钥
 例如： 201.1.2.10    %any:         PAK        "12345"
