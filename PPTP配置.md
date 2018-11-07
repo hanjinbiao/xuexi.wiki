@@ -14,9 +14,11 @@ rpm -ivh _下载下来的安装包_
 ```
 ###### 2.2 修改/etc/ppp/chap-secrets
 ```
-     client         server               secret          IP addresses
-      帐号       pptpd.conf中定义的名称     账户密码         允许连接的公网地址
-例如： harry          *（表示所有）          123             *（表示所有）
+      client         server                   secret          IP addresses
+      帐号           pptpd.conf中定义的名称     账户密码         允许连接的公网地址
+例如： harry         *（表示所有）              123             *（表示所有）
 
 ```
+###### 3.配置路由转发
+` echo "1" > /proc/sys/net/ipv4/ip_forward `
 ***
