@@ -1,1 +1,2 @@
-[2018-9-7:VPN配置](https://github.com/hanjinbiao/xuexi/wiki/VPN配置)
+#### 2018-9-7
+[GRE配置](https://github.com/hanjinbiao/xuexi/wiki/GRE配置)
