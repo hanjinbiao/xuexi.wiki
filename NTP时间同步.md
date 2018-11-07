@@ -7,8 +7,12 @@ yum install chrony -y
 ##### 2.配置
 `vim /etc/chrony.conf`
 ```
+_______________________________________________________________
 做为客户端,只需要修改如下：
 server 上级时间同步服务器的IP或者域名 iburst
+server ntp1.aliyun.com iburst
+server ntp2.aliyun.com iburst
+_________________________________________________________________
 做为服务端,需要修改如下：
 以阿里云的时间服务器来同步
 server ntp1.aliyun.com iburst
