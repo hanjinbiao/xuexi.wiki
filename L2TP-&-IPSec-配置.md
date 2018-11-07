@@ -51,16 +51,25 @@ local ip = "本机IP"
 ```
 ###### 3.3 修改/etc/ppp/chap-secrets
 ```
-修改参数
- 
-##### 4.设置iptables转发
+     client         server                   secret          IP addresses
+      帐号           pptpd.conf中定义的名称     账户密码         允许连接的公网地址
+例如： harry         *（表示所有）              123             *（表示所有）
+```
+##### 4.开启服务器路由功能
+```
+echo 1 > /proc/sys/net/ipv4/ip_forward
+```
+##### 5.设置iptables转发
 ```
     iptables -t nat -A POSTROUTING -s "remoteip设置的网段" -j SNAT -to-source "localip设置的IP"
 例  iptables -t nat -A POSTROUTING -s "192.168.3.0/24" -j SNAT -to-source "202.1.2.5"
 ```
 ##### 5.重启服务,并设置自动开启
 ```
-   systemctl restart pptpd.service 
-   syetemctl enable  pptpd.service
+   systemctl restart ipsec.service  ( 查看ipsec服务 ss -antulp | grep pluto)
+   syetemctl enable  ipsec.service
+   systemctl restart xl2tpd.service
+   systemctl enable  xl2tpd.service
+
 ```
 ***
