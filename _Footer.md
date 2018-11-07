@@ -7,6 +7,9 @@ ____________________________________________________________________________
 5. [linux基础](http://naotu.baidu.com/file/46be703f7379d8f1098e3d15766b50b8?token=b3330fad9ca02a13)
 6. [PXE装机](http://naotu.baidu.com/file/c8b6484a832c8cdda76414650b5c48a3?token=68ba1b2c1bca078e)
 ____________________________________________________________________________
+#### Nginx
+[Nginx相关模块](https://github.com/hanjinbiao/nginx)
+____________________________________________________________________________
 #### VPN配置学习
 [1. GRE配置](https://github.com/hanjinbiao/xuexi/wiki/GRE配置)  
 [2. PPTP配置](https://github.com/hanjinbiao/xuexi/wiki/PPTP配置)     
