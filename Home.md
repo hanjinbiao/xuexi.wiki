@@ -1,1 +1,1 @@
-``Welcome to the xuexi wiki!
+# Welcome to wiki!
