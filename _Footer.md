@@ -1,1 +1,1 @@
-[GRE配置](https://github.com/hanjinbiao/xuexi/wiki/VPN配置)
+[配置](https://github.com/hanjinbiao/xuexi/wiki/VPN配置)
