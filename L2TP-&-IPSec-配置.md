@@ -1,7 +1,7 @@
 ### L2TP & IPSec
 ***
 ##### [L2TP安装包下载](https://github.com/hanjinbiao/lnmp_soft/blob/master/vpn/xl2tpd-1.3.8-2.el7.x86_64.rpm)
-#### 服务端设置：
+##### 服务端设置：
 ##### 1.安装
 ```
 rpm -ivh _下载下来的安装包_
