@@ -1,1 +1,1 @@
-[配置](https://github.com/hanjinbiao/xuexi/wiki/VPN配置)
+[VPN配置](https://github.com/hanjinbiao/xuexi/wiki/VPN配置)
