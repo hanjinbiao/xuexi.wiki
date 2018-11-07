@@ -1,6 +1,6 @@
 ### PPTP
 ***
-[点击可下载安装包](https://github.com/hanjinbiao/lnmp_soft/blob/master/vpn/pptpd-1.4.0-2.el7.x86_64.rpm)
+##### [点击可下载安装包](https://github.com/hanjinbiao/lnmp_soft/blob/master/vpn/pptpd-1.4.0-2.el7.x86_64.rpm)
 ***
 ##### 服务端设置：
 ```
