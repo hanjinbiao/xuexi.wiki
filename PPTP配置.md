@@ -7,7 +7,7 @@
 rpm -ivh _下载下来的安装包_
 ```
 ###### 2.配置
-1. 修改/etc/pptpd.conf
+1. ######## 修改/etc/pptpd.conf
 ```
 在文件最下边加：
   localip 本机IP地址 (202.1.2.5)
