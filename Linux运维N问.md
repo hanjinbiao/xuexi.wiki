@@ -11,6 +11,8 @@ require-mppe-128
 ```
 ### NTP相关
 ##### 1 简述NTP协议的功能？
-`Network Time Protocol是网络时间协议，它用来同步网络中各个计算机的时间的协议，她采用的是Stratum（分层设计），Stratum层的总数限制在15以内。`
+```
+Network Time Protocol是网络时间协议，它用来同步网络中各个计算机的时间的协议，她采用的是Stratum（分层设计），Stratum层的总数限制在15以内。
+```
 ##### 2 RHEL7系统中使用什么工具提供了NTP服务器与客户端的功能？
 `chrony`
