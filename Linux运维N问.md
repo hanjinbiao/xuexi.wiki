@@ -11,8 +11,21 @@ require-mppe-128
 ```
 ### NTP相关
 ##### 1 简述NTP协议的功能？
-```
-Network Time Protocol是网络时间协议，它用来同步网络中各个计算机的时间的协议，她采用的是Stratum（分层设计），Stratum层的总数限制在15以内。
-```
+`Network Time Protocol是网络时间协议，它用来同步网络中各个计算机的时间的协议，她采用的是Stratum（分层设计），Stratum层的总数限制在15以内。`
 ##### 2 RHEL7系统中使用什么工具提供了NTP服务器与客户端的功能？
 `chrony`
+
+### SVN相关
+##### 1 什么是subversion
+`subversion 是一个文件管理系统，可以实现文件的分离读写，多人编辑，多历史版本保存`
+##### 2 客户端与SVN服务器通信的方式有哪些
+`本地：file://  远程：svn：// WEB访问：`
+##### 3 subversion的版本模型是什么
+`拷贝-修改-合并模型`
+##### 4 如何对Subversion版本库进行备份与还原
+```
+备份：svnadmin dump /var/svn/project/ > project.bak
+还原：svnadmin create /var/svn/project2
+     svnadmin load /var/svn/project2 < project.bak
+```
+##### 5 
