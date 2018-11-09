@@ -28,4 +28,11 @@ require-mppe-128
 还原：svnadmin create /var/svn/project2
      svnadmin load /var/svn/project2 < project.bak
 ```
-##### 5 
+### 其他
+##### 1 rhel7中如何对源码打包
+```
+yum install rpm-build -y
+rpmbuild -ba build.spec (此命令会出错，但是会在当前文件生成rpmbuild目录）
+./rpmbuild/SPECS/build.spec  此文件编写编译的过程
+./rpmbuild/SOURCES/xxxx.tar.gz 存放需要编译的压缩包
+```
