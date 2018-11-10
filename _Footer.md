@@ -10,17 +10,17 @@ ____________________________________________________________________________
 #### Nginx
 [Nginx优化配置](https://github.com/hanjinbiao/nginx)
 ____________________________________________________________________________
-#### VPN配置学习
+#### VPN
 [1. GRE配置](https://github.com/hanjinbiao/xuexi/wiki/GRE配置)  
 [2. PPTP配置](https://github.com/hanjinbiao/xuexi/wiki/PPTP配置)     
 [3. L2TP&IPSec配置](https://github.com/hanjinbiao/xuexi/wiki/L2TP&IPSec配置)   
 [拓展:GitHub的shadowsocks](https://github.com/hanjinbiao/ss-bash)
 ____________________________________________________________________________
-#### NTP时间同步
+#### NTP
 [NTP时间同步](https://github.com/hanjinbiao/xuexi/wiki/NTP时间同步)
 ____________________________________________________________________________
-#### PSSH远程工具
+#### PSSH
 [PSSH使用](https://github.com/hanjinbiao/xuexi/wiki/PSHH相关)
 ____________________________________________________________________________
-#### ISCSI块储存及多路径
+#### Iscsi
 [ISCSI块储存及多路径](https://github.com/hanjinbiao/xuexi/wiki/ISCSI块储存及多路径)
