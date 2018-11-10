@@ -22,5 +22,5 @@ ____________________________________________________________________________
 #### PSSH远程工具
 [PSSH使用](https://github.com/hanjinbiao/xuexi/wiki/PSHH相关)
 ____________________________________________________________________________
-#### ISCSI
-[ISCSI](https://github.com/hanjinbiao/xuexi/wiki/ISCSI)
+#### ISCSI块储存及多路径
+[ISCSI块储存及多路径](https://github.com/hanjinbiao/xuexi/wiki/ISCSI块储存及多路径)
