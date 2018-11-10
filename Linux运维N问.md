@@ -28,6 +28,30 @@ require-mppe-128
 还原：svnadmin create /var/svn/project2
      svnadmin load /var/svn/project2 < project.bak
 ```
+### 储存及Udev
+##### 1.服务器创建存储技术有哪些？
+```
+SCSI | DAS | NAS | SAN | ISCSI
+```
+##### 2 配置iSCSI服务器及客户端的操作流程
+[详细请点我](https://github.com/hanjinbiao/xuexi/wiki/ISCSI块储存及多路径)
+##### 3 简述使用udev管理设备文件的好处及作用？
+```
+好处：
+和devfs比较，
+1.动态的，只有连接在主机上，才会创建文件
+2.与主、次的设备编号无关
+3.为设备提供持久、一致的名字
+作用：
+从内核收到添加/移除硬件事件时，
+udev将会分析：/sys目录下信息/etc/udev/rules.d目录中的规则基于分析结果，
+udev会：处理设备命名，决定要创建哪些设备文件或链接，决定如何设置属性，决定触发哪些事件
+```
+##### 4 Multipath多路径，怎么识别多个I/O路径是同一个设备？
+```
+比较它们的wwid
+/usr/lib/udev/scsi_id --whitelisted --device=设备路径
+```
 ### 其他
 ##### 1 rhel7中如何对源码打包
 ```
