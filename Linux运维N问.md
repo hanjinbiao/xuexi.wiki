@@ -34,7 +34,7 @@ require-mppe-128
 SCSI | DAS | NAS | SAN | ISCSI
 ```
 ##### 2 配置iSCSI服务器及客户端的操作流程
-[详细请点我](https://github.com/hanjinbiao/xuexi/wiki/ISCSI块储存及多路径)
+#####[详细请点我](https://github.com/hanjinbiao/xuexi/wiki/ISCSI块储存及多路径)
 ##### 3 简述使用udev管理设备文件的好处及作用？
 ```
 好处：
