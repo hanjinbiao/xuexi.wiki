@@ -9,7 +9,7 @@ ____________________________________________________________________________
 7. [linux运维N问](https://github.com/hanjinbiao/xuexi/wiki/Linux运维N问)
 ____________________________________________________________________________
 #### Nginx
-[Nginx优化配置](https://github.com/hanjinbiao/nginx)
+[Nginx优化配置](https://github.com/hanjinbiao/nginx)  
 [拓展：大神的笔记](https://github.com/jaywcjlove/nginx-tutorial/tree/677a2a1a9c17be0a8ca7c2ad80b3691c7087979e)
 ____________________________________________________________________________
 #### VPN
