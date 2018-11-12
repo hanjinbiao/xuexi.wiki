@@ -1,3 +1,53 @@
+### Haproxy
+##### 1 HAProxy工作模式有哪些？
+```
+mode http : 检查客户发来的消息，7层模型
+mode tcp ： 在服务器和客户端简历对话，不检查第7层的信息
+mode health ： 仅做健康检查使用
+```
+##### 2 HTTP Keep-alive事务模型的特点是什么？
+```
+一次连接可以传输多个请求；
+客户端需要知道传输内容的长度，以避免无限期的等待传输结束；
+降低两个HTTP事务间的延迟；
+需要相对较少的服务器资源
+```
+##### 3 HAProxy配置文件有哪些组成部分？
+```
+global：全局配置文件
+default：为后续的其他部分设置缺省参数，缺省参数可以被后续部分重置；
+frontend：描述集群接收客户端请求的信息集合；
+backend：描述转发链接的后端服务器集合；
+listen：把frontend和backend结合到一起的完整声明。
+```
+##### 4 使用Keepalived实现LVS功能？
+`要求：虚拟服务器IP地址为192.168.1.1，采用的LVS调度算法为RR，LVS的模式为DR，Real Server的IP地址分别为192.168.1.10和192.168.1.11。只需写出虚拟服务器部分的配置文件`
+```
+vitual_server 192.168.1.1 {
+    delay_loop 6
+    lb_algo rr
+    lb_kind DR
+    protocol TCP
+    real_server 192.168.1.10 {
+        weight 1
+        TCP_CHECK{
+           connect_timeout 3
+           nb_get_retry 3
+           delay_before_retry 3
+        }
+     }
+     real_server 192.168.1.11 {
+        weight 1
+        TCP_CHECK{
+           connect_timeout 3
+           nb_get_retry 3
+           delay_before_retry 3
+        }
+     }
+
+}
+
+```
 ### VPN相关    
 ##### 1 列出常见的VPN技术？  
 `gre | pptp | xl2tp+IPsec | SSL Vpn`
