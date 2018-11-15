@@ -8,6 +8,7 @@ ____________________________________________________________________________
 6. [PXE装机](http://naotu.baidu.com/file/c8b6484a832c8cdda76414650b5c48a3?token=68ba1b2c1bca078e)
 7. [linux运维N问](https://github.com/hanjinbiao/xuexi/wiki/Linux运维N问)  
 8. [ceph](http://naotu.baidu.com/file/3999d408487efaa474d09aaded21c57d?token=70bccb803295bb39)
+9. [回忆二阶段](
 ____________________________________________________________________________
 #### Nginx
 [Nginx优化配置](https://github.com/hanjinbiao/nginx)  
