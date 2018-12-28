@@ -1,5 +1,10 @@
 master
-
+```
+#测试环境
+manager 192.168.1.15
+worker01 192.168.1.16
+worker02 192.168.1.17
+```
 1. 构建manager
 ```
 docker swarm init 
@@ -274,6 +279,9 @@ this node joined a swarm as a== worker.
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 0eab70a5b3c0        alpine:latest       "ping baidu.com"    21 seconds ago      Up 18 seconds                           myping.3.66qnchecp0ivva578mhl6mzij
 
+```
 
-
+docker容器的监控：
+```
+docker run  --vloume=/var/run:/var/run:rw  --vloume=/var/lib/docker:/var/lib/docker:ro --vloume=/sys/fs/cgroup:/sys/fs/cgorup:ro   --publish=8080:8080 --detach=true google/cadvisor
 ```
